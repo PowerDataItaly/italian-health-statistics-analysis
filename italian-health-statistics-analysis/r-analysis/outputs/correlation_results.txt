@@ -1,0 +1,88 @@
+===============================================================================
+ITALIAN HEALTH STATISTICS - CORRELATION ANALYSIS RESULTS
+===============================================================================
+Date: August 2024
+Author: Patrizia Parca
+Sample: 20 Italian Regions (2022 data)
+
+===============================================================================
+DESCRIPTIVE STATISTICS
+===============================================================================
+
+Smoking Rate 2022:
+- Mean: 19.65%
+- Standard Deviation: 2.09%
+- Coefficient of Variation: 10.67%
+- Range: 15.82% (Veneto) to 23.18% (Umbria)
+
+Poor Health Rate 2022:
+- Mean: 6.32%
+- Standard Deviation: 1.56%
+- Coefficient of Variation: 24.68%
+- Range: 3.49% (Trentino-Alto Adige) to 9.83% (Sardegna)
+
+===============================================================================
+CORRELATION ANALYSIS
+===============================================================================
+
+Pearson Correlation Coefficient: r = 0.081
+- Interpretation: Very weak positive correlation
+- Direction: As smoking rates increase, poor health rates tend to increase slightly
+- Strength: Negligible relationship
+
+Statistical Significance:
+- P-value: 0.733
+- Critical value (α = 0.05): 0.05
+- Result: NOT STATISTICALLY SIGNIFICANT
+- 95% Confidence Interval: [-0.365, 0.495]
+
+===============================================================================
+LINEAR REGRESSION ANALYSIS
+===============================================================================
+
+Regression Equation: Y = 4.89 + 0.061X
+Where:
+- Y = Poor Health Rate (%)
+- X = Smoking Rate (%)
+
+Model Statistics:
+- R-squared: 0.006 (0.6%)
+- Adjusted R-squared: -0.049
+- F-statistic: 0.120
+- P-value: 0.733
+- Standard Error: 1.605
+
+Interpretation:
+- Only 0.6% of variance in poor health is explained by smoking rates
+- For every 1% increase in smoking, poor health increases by 0.061%
+- Model has very poor predictive power
+
+===============================================================================
+REGIONAL ANALYSIS
+===============================================================================
+
+TOP 5 HIGHEST POOR HEALTH RATES:
+1. Sardegna: 9.83%
+2. Sicilia: 8.79%
+3. Calabria: 7.81%
+4. Liguria: 7.30%
+5. Puglia: 7.29%
+
+TOP 5 HIGHEST SMOKING RATES:
+1. Umbria: 23.18%
+2. Emilia-Romagna: 21.84%
+3. Liguria: 21.85%
+4. Molise: 21.64%
+5. Lazio: 20.75%
+
+KEY OBSERVATION:
+The regions with highest poor health rates (Sardegna, Sicilia) do not match 
+the regions with highest smoking rates (Umbria, Emilia-Romagna), supporting 
+the weak correlation finding.
+
+===============================================================================
+CONCLUSIONS
+===============================================================================
+
+1. WEAK CORRELATION: Smoking rates show negligible correlation with poor health 
+   perception across It
